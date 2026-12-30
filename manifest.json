@@ -1,0 +1,126 @@
+{
+  "file_count": 24,
+  "files": [
+    {
+      "bytes": 49,
+      "path": ".gitignore",
+      "sha256": "250d241f27a271af50208e2a026cb2b367df66cbbdabe1870ad10ff87aa96669"
+    },
+    {
+      "bytes": 501,
+      "path": "CITATION.cff",
+      "sha256": "35c9a8ac50bbc05f93be57633f0c686c7194a602894a65cc76d188755e9afaf7"
+    },
+    {
+      "bytes": 900,
+      "path": "LICENSE",
+      "sha256": "b90fd720a944f6becf86fbf5faf69ce058bc3987d9a6ff2ab4ba5d52cb5a7505"
+    },
+    {
+      "bytes": 6491,
+      "path": "README.md",
+      "sha256": "0dd5fbd81ba63b48f3e5e1c14c0114fde8461a694c4fa4132d3be10fafc49eb6"
+    },
+    {
+      "bytes": 16259,
+      "path": "cpp/verify_pc1687.cpp",
+      "sha256": "3cf38740475b0fa5d0870b7aef739bee84eed309e7428d042a7b2c42a49ae66d"
+    },
+    {
+      "bytes": 19127,
+      "path": "data/results_t1.json",
+      "sha256": "0247dd650c13192e8d2314fdf59cfa8f7dbdd989478d1619d8fa697940a254e4"
+    },
+    {
+      "bytes": 4930,
+      "path": "data/results_t2.json",
+      "sha256": "148e60938cd60e48a4eb4e9ed13163305a91d89cb33caf319dd8cc441a375b06"
+    },
+    {
+      "bytes": 7175,
+      "path": "data/results_t3.json",
+      "sha256": "52f4760d3b173daaf512f4a376fc1e511151b047e3d6a0841ef38c855f4b2486"
+    },
+    {
+      "bytes": 678,
+      "path": "data/results_t4.json",
+      "sha256": "0faeb39345c9fbbc71a135377c786dfe21b2af125cce054c40d14c855e5eb090"
+    },
+    {
+      "bytes": 1478,
+      "path": "data/results_t5.json",
+      "sha256": "e627e6f2004dc416598e0d689166c07ef379a3b78f703f933a74a1bdac72c0cd"
+    },
+    {
+      "bytes": 5904,
+      "path": "data/results_t6.json",
+      "sha256": "34735d08851f6c31269db1dbd29af072e1eb4f4ea21f43d5f431e82fea101ad1"
+    },
+    {
+      "bytes": 889896,
+      "path": "data/t2_l3_verify.json",
+      "sha256": "cdc7e4a6863409cbd913e4fa433af8e935c6cefd416638dadff6d99843a33839"
+    },
+    {
+      "bytes": 228475,
+      "path": "data/t5_minimal_core.json",
+      "sha256": "329f60d2f371ab7dbb1056fe2df294e6fa580adef2df0198cdbea65b98e78954"
+    },
+    {
+      "bytes": 12490,
+      "path": "docs/proof.md",
+      "sha256": "8f36c89fda9bea281ba9ed82d7e0cadfdd2c1f1bae9f909d5502260d72fbcebc"
+    },
+    {
+      "bytes": 5479,
+      "path": "log.md",
+      "sha256": "98a1ec475dba667f537ca7b9ab6d0db3289e5a5af7b18da96c80608a3c041aa4"
+    },
+    {
+      "bytes": 1530,
+      "path": "reproduce.sh",
+      "sha256": "b48030724be5c96b729d04dfa4a70bf172fb38df78a326d6601763c58bb60fdb"
+    },
+    {
+      "bytes": 1350,
+      "path": "scripts/guard.py",
+      "sha256": "8fe122d6d5c9abeba9e35e3a58eae7dbef537b7f1380a3fafe00521d9b0da9ae"
+    },
+    {
+      "bytes": 1223,
+      "path": "scripts/make_manifest.py",
+      "sha256": "b4926ad38ce3c28a22159d5fac1337fd16c2686a8f0bebeca5abe2b37deda5e3"
+    },
+    {
+      "bytes": 15578,
+      "path": "scripts/prove_t1_power_counting.py",
+      "sha256": "0d2e6690fa1929724d358068f659052d116f4fa3b214bfd73e25e0ce3c29e3ab"
+    },
+    {
+      "bytes": 61160,
+      "path": "scripts/prove_t2_lower_loops.py",
+      "sha256": "9a6296fcf74351a6e196fc3f496cdb396041ea5710133f8805c44601cfc784eb"
+    },
+    {
+      "bytes": 29030,
+      "path": "scripts/prove_t3_t4_five_loop_audit.py",
+      "sha256": "1980be6c51f077e66098d31813d375c5f198627bed44aabad572487464d255ad"
+    },
+    {
+      "bytes": 21188,
+      "path": "scripts/prove_t5_five_loop_unsat.py",
+      "sha256": "a4e2a6c8d43392eee24fef4ad9d17a5a96170f55a8643106dbc75fae3766de3e"
+    },
+    {
+      "bytes": 16128,
+      "path": "scripts/prove_t6_literature_audit.py",
+      "sha256": "8adb50e8a5d4fc4c8955ae10835be44a0a3f7490d15f368c77b2515bddf8dd54"
+    },
+    {
+      "bytes": 12467,
+      "path": "tests/test_tamper.py",
+      "sha256": "d7578651807c5ea29d90a2eef9b312debc8daa2d49c3bbd9651fc0dc8333ac95"
+    }
+  ],
+  "problem": "PC-1687"
+}

@@ -1,0 +1,186 @@
+{
+  "n_checked_by_calculation": 5,
+  "n_manual_reading_only": 12,
+  "n_sources_total": 17,
+  "numeric_crosschecks": {
+    "arXiv_1201_5366_ansatz_43x2_pass": true,
+    "arXiv_1207_6666_ratio_abs_err": 0.027190332326283987,
+    "arXiv_1207_6666_ratio_pass": true,
+    "arXiv_1207_6666_ratio_printed": 45.0,
+    "arXiv_1207_6666_ratio_val": 45.027190332326285,
+    "arXiv_1804_09311_eq611_abs_err": 0.019626666666666667,
+    "arXiv_1804_09311_eq611_pass": true,
+    "arXiv_1804_09311_eq611_printed": -17.9,
+    "arXiv_1804_09311_eq611_val": -17.880373333333335,
+    "arXiv_1804_09311_eq68_vs_1207_pass": true,
+    "arXiv_1804_09311_table2_pass": true,
+    "arXiv_2112_05178_table1_sums_pass": true,
+    "t1_cross_consistency": true,
+    "t2_cross_consistency": true,
+    "t3_cross_consistency": true
+  },
+  "open_status_confirmed_date": "2026-12-27 (arXiv:2612.43655v1 Sec. I)",
+  "sources": [
+    {
+      "arxiv_id": "1804.09311",
+      "card_source": true,
+      "checked_by_calculation": true,
+      "date": "2018-04-25",
+      "doi": "10.1103/PhysRevD.98.086021",
+      "title": "Ultraviolet Properties of N = 8 Supergravity at Five Loops",
+      "version": 1
+    },
+    {
+      "arxiv_id": "1909.01358",
+      "card_source": true,
+      "checked_by_calculation": true,
+      "date": "2019-09-03",
+      "doi": "",
+      "title": "The Duality Between Color and Kinematics and its Applications",
+      "version": 1
+    },
+    {
+      "arxiv_id": "0805.3993",
+      "card_source": false,
+      "checked_by_calculation": false,
+      "date": "2008-10-10",
+      "doi": "10.1103/PhysRevD.78.085011",
+      "title": "New Relations for Gauge-Theory Amplitudes",
+      "version": 2
+    },
+    {
+      "arxiv_id": "1004.0476",
+      "card_source": false,
+      "checked_by_calculation": false,
+      "date": "2010-07-30",
+      "doi": "10.1103/PhysRevLett.105.061602",
+      "title": "Perturbative Quantum Gravity as a Double Copy of Gauge Theory",
+      "version": 2
+    },
+    {
+      "arxiv_id": "1201.5366",
+      "card_source": false,
+      "checked_by_calculation": true,
+      "date": "2012-10-16",
+      "doi": "10.1103/PhysRevD.85.105014",
+      "title": "Simplifying Multiloop Integrands and Ultraviolet Divergences of Gauge Theory and Gravity Amplitudes",
+      "version": 2
+    },
+    {
+      "arxiv_id": "1207.6666",
+      "card_source": false,
+      "checked_by_calculation": true,
+      "date": "2012-12-21",
+      "doi": "10.1103/PhysRevLett.109.241602",
+      "title": "The Five-Loop Four-Point Amplitude of N=4 super-Yang-Mills Theory",
+      "version": 2
+    },
+    {
+      "arxiv_id": "1511.06652",
+      "card_source": false,
+      "checked_by_calculation": false,
+      "date": "2015-12-01",
+      "doi": "10.1007/JHEP12(2015)135",
+      "title": "Overcoming Obstacles to Colour-Kinematics Duality at Two Loops",
+      "version": 2
+    },
+    {
+      "arxiv_id": "1708.06807",
+      "card_source": false,
+      "checked_by_calculation": false,
+      "date": "2017-11-18",
+      "doi": "10.1103/PhysRevD.96.126012",
+      "title": "The Five-Loop Four-Point Integrand of N=8 Supergravity as a Generalized Double Copy",
+      "version": 2
+    },
+    {
+      "arxiv_id": "2108.03030",
+      "card_source": false,
+      "checked_by_calculation": false,
+      "date": "2023-03-22",
+      "doi": "10.1016/j.nuclphysb.2023.116144",
+      "title": "Tree-Level Color-Kinematics Duality Implies Loop-Level Color-Kinematics Duality up to Counterterms",
+      "version": 3
+    },
+    {
+      "arxiv_id": "2112.05178",
+      "card_source": false,
+      "checked_by_calculation": true,
+      "date": "2021-12-09",
+      "doi": "",
+      "title": "Maximal Super-Yang-Mills at Six Loops via Novel Integrand Bootstrap",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2204.06547",
+      "card_source": false,
+      "checked_by_calculation": false,
+      "date": "2022-04-13",
+      "doi": "",
+      "title": "Snowmass White Paper: the Double Copy and its Applications",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2309.16558",
+      "card_source": false,
+      "checked_by_calculation": false,
+      "date": "2023-09-28",
+      "doi": "",
+      "title": "Revealing the Landscape of Globally Color-Dual Multi-loop Integrands",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2408.07780",
+      "card_source": false,
+      "checked_by_calculation": false,
+      "date": "2024-08-14",
+      "doi": "",
+      "title": "An exercise in Color-Dual Cut Tiling: N=8 Supergravity from Positivity",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2409.11484",
+      "card_source": false,
+      "checked_by_calculation": false,
+      "date": "2024-12-06",
+      "doi": "",
+      "title": "Off-shell color-kinematics duality from codifferentials",
+      "version": 2
+    },
+    {
+      "arxiv_id": "2608.05973",
+      "card_source": false,
+      "checked_by_calculation": false,
+      "date": "2026-08-06",
+      "doi": "",
+      "title": "Three-Loop Five-Point CK-Dual Amplitudes and UV Structure in N=4 SYM and N=8 SUGRA",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2611.26194",
+      "card_source": false,
+      "checked_by_calculation": false,
+      "date": "2026-11-19",
+      "doi": "",
+      "title": "Full-Color Two-loop Four-point Form Factor in N=4 SYM with Global CK-duality",
+      "version": 1
+    },
+    {
+      "arxiv_id": "2612.43655",
+      "card_source": false,
+      "checked_by_calculation": false,
+      "date": "2026-12-27",
+      "doi": "",
+      "title": "Two-Loop Six-Point Color-Kinematics Dual Integrands in N=4 SYM and N=8 SUGRA",
+      "version": 1
+    }
+  ],
+  "theorem": "T6_primary_source_literature_and_metadata_audit",
+  "upheld_challenges_reviewed": [
+    {
+      "issue": 6734,
+      "status": "upheld",
+      "summary": "Replaced stored title 'Abstract' for arXiv:1909.01358 with 'The Duality Between Color and Kinematics and its Applications'."
+    }
+  ]
+}

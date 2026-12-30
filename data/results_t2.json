@@ -1,0 +1,231 @@
+{
+  "L2": {
+    "all3_k0_homogeneous_dim_ker": 1,
+    "dim_ker": 0,
+    "jac_stats": {
+      "2-term": 12,
+      "3-term": 2
+    },
+    "k_max": 0,
+    "n_eqs": 16,
+    "n_excluded_2l2pt_1pr": 1,
+    "n_graphs": 2,
+    "n_no_triangle_cubic_graphs": 3,
+    "n_vars": 4,
+    "numerators": [
+      "(-1)*s",
+      "(1)*s"
+    ],
+    "unique": true
+  },
+  "L3": {
+    "excluded_graph_flags": [
+      [
+        "2L_3pt"
+      ],
+      [
+        "2L_3pt"
+      ],
+      [
+        "2L_3pt"
+      ],
+      [
+        "2L_3pt",
+        "3L_2pt"
+      ],
+      [
+        "2L_3pt",
+        "3L_2pt"
+      ]
+    ],
+    "k0_farkas_support_size": 4,
+    "k0_farkas_y_dot_b": 4545,
+    "k0_homogeneous_dim_ker": 2,
+    "k0_with_ladder_s2_status": "SAT",
+    "k0_with_mc_status": "UNSAT",
+    "k0_with_mc_tc_idx": 4,
+    "k1_12g_common_denominator": 3,
+    "k1_12g_homogeneous_dim_ker": 3,
+    "k1_12g_jac_stats": {
+      "2-term": 82,
+      "3-term": 38
+    },
+    "k1_12g_n_eqs": 2969,
+    "k1_12g_n_vars": 252,
+    "k1_12g_no_ngon_dim_ker": 3,
+    "k1_12g_no_st_dim_ker": 3,
+    "k1_12g_numerators": [
+      {
+        "c456": [
+          2,
+          3,
+          1
+        ],
+        "idx": 0,
+        "max_ldeg": 0,
+        "n_aut": 2,
+        "numerator": "(-2/3)*s*u + (-1/3)*s^2",
+        "orig_17_idx": 0
+      },
+      {
+        "c456": [
+          3,
+          0,
+          4
+        ],
+        "idx": 1,
+        "max_ldeg": 0,
+        "n_aut": 4,
+        "numerator": "(2/3)*s*u + (1/3)*s^2",
+        "orig_17_idx": 1
+      },
+      {
+        "c456": [
+          1,
+          4,
+          0
+        ],
+        "idx": 2,
+        "max_ldeg": 0,
+        "n_aut": 8,
+        "numerator": "(1)*s^2",
+        "orig_17_idx": 2
+      },
+      {
+        "c456": [
+          3,
+          0,
+          2
+        ],
+        "idx": 3,
+        "max_ldeg": 0,
+        "n_aut": 4,
+        "numerator": "(-1)*s^2",
+        "orig_17_idx": 3
+      },
+      {
+        "c456": [
+          2,
+          1,
+          1
+        ],
+        "idx": 4,
+        "max_ldeg": 1,
+        "n_aut": 2,
+        "numerator": "(1)*s*u + (2/3)*s*2p1.l5 + (-1/3)*s*2p2.l5 + (1/3)*s*2p3.l5 + (1/3)*u*2p1.l5 + (1/3)*u*2p2.l5 + (2/3)*u*2p3.l5",
+        "orig_17_idx": 5
+      },
+      {
+        "c456": [
+          2,
+          0,
+          4
+        ],
+        "idx": 5,
+        "max_ldeg": 1,
+        "n_aut": 2,
+        "numerator": "(-1)*s*u + (-2/3)*s*2p1.l5 + (1/3)*s*2p2.l5 + (-1/3)*s*2p3.l5 + (-1/3)*u*2p1.l5 + (-1/3)*u*2p2.l5 + (-2/3)*u*2p3.l5",
+        "orig_17_idx": 6
+      },
+      {
+        "c456": [
+          1,
+          3,
+          1
+        ],
+        "idx": 6,
+        "max_ldeg": 1,
+        "n_aut": 1,
+        "numerator": "(1)*s*u + (2/3)*s*2p1.l5 + (-1/3)*s*2p2.l5 + (1/3)*s*2p3.l5 + (1/3)*u*2p1.l5 + (1/3)*u*2p2.l5 + (2/3)*u*2p3.l5",
+        "orig_17_idx": 7
+      },
+      {
+        "c456": [
+          1,
+          2,
+          2
+        ],
+        "idx": 7,
+        "max_ldeg": 1,
+        "n_aut": 2,
+        "numerator": "(-1/3)*s*2p1.l5 + (-1/3)*s*2p1.l6 + (1/3)*s*2p2.l5 + (-2/3)*s*2p3.l5 + (1/3)*s*2p3.l6 + (1/3)*u*2p1.l5 + (-2/3)*u*2p1.l6 + (2/3)*u*2p2.l5 + (-1)*u*2p2.l6 + (-1/3)*u*2p3.l5 + (-1/3)*u*2p3.l6",
+        "orig_17_idx": 9
+      },
+      {
+        "c456": [
+          2,
+          3,
+          1
+        ],
+        "idx": 8,
+        "max_ldeg": 0,
+        "n_aut": 4,
+        "numerator": "(2/3)*s*u + (1/3)*s^2",
+        "orig_17_idx": 10
+      },
+      {
+        "c456": [
+          2,
+          2,
+          0
+        ],
+        "idx": 9,
+        "max_ldeg": 0,
+        "n_aut": 4,
+        "numerator": "(-1)*s^2",
+        "orig_17_idx": 12
+      },
+      {
+        "c456": [
+          2,
+          0,
+          4
+        ],
+        "idx": 10,
+        "max_ldeg": 0,
+        "n_aut": 16,
+        "numerator": "(-1)*s^2",
+        "orig_17_idx": 13
+      },
+      {
+        "c456": [
+          0,
+          4,
+          2
+        ],
+        "idx": 11,
+        "max_ldeg": 1,
+        "n_aut": 8,
+        "numerator": "(1/3)*s*u + (-1/3)*s*2p1.l5 + (1)*s*2p1.l6 + (-2/3)*s*2p1.l7 + (-2/3)*s*2p2.l5 + (1/3)*s*2p2.l6 + (-1/3)*s*2p2.l7 + (-1/3)*s*2p3.l5 + (2/3)*s*2p3.l6 + (-1)*s*2p3.l7 + (-1/3)*s^2 + (-2/3)*u*2p1.l5 + (1)*u*2p1.l6 + (-1/3)*u*2p1.l7 + (-1/3)*u*2p2.l5 + (2/3)*u*2p2.l6 + (1/3)*u*2p2.l7 + (1/3)*u*2p3.l5 + (1/3)*u*2p3.l6",
+        "orig_17_idx": 14
+      }
+    ],
+    "k1_12g_unique_given_mc": true,
+    "k1_all17_homogeneous_dim_ker": 3,
+    "k_min_required": 1,
+    "n_core_graphs": 12,
+    "n_excluded_graphs": 5,
+    "n_no_triangle_cubic_graphs": 17
+  },
+  "summary_ladder": [
+    {
+      "L": 1,
+      "k_min": 0,
+      "n_graphs_core": 1,
+      "unique": true
+    },
+    {
+      "L": 2,
+      "k_min": 0,
+      "n_graphs_core": 2,
+      "unique": true
+    },
+    {
+      "L": 3,
+      "k_min": 1,
+      "n_graphs_core": 12,
+      "unique": true
+    }
+  ],
+  "theorem": "T2_lower_loop_color_dual_reconstruction"
+}

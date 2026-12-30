@@ -1,0 +1,75 @@
+{
+  "all_rows_rebuilt_from_first_principles": true,
+  "constraint_spec": {
+    "K": 3,
+    "delta_ngon": 0,
+    "require_st": true,
+    "require_sym": true,
+    "use_2term": true,
+    "use_mc": true
+  },
+  "exact_Q_yT_A_zero": true,
+  "exact_Q_yT_b_nonzero": true,
+  "farkas_support_rows": 41,
+  "farkas_tag_counts": {
+    "MC": 41
+  },
+  "farkas_y_dot_b_digits": 74,
+  "mc_propagator_zero_checks": 656,
+  "n_core_graphs": 1,
+  "n_vars_total": 270,
+  "per_graph_basis_sizes": {
+    "280": 270
+  },
+  "relaxation_sweep": {
+    "baseline": {
+      "n_eqs": 269,
+      "n_vars": 270,
+      "rank": 168,
+      "status": "UNSAT"
+    },
+    "relax_K_plus1": {
+      "n_eqs": 269,
+      "n_vars": 414,
+      "rank": 177,
+      "status": "SAT"
+    },
+    "relax_ngon_n_minus_3": {
+      "n_eqs": 230,
+      "n_vars": 1719,
+      "rank": 230,
+      "status": "SAT"
+    },
+    "relax_no_2term": {
+      "n_eqs": 269,
+      "n_vars": 270,
+      "rank": 168,
+      "status": "UNSAT"
+    },
+    "relax_no_mc": {
+      "n_eqs": 129,
+      "n_vars": 270,
+      "rank": 128,
+      "status": "SAT"
+    },
+    "relax_no_ngon": {
+      "n_eqs": 230,
+      "n_vars": 2520,
+      "rank": 230,
+      "status": "SAT"
+    },
+    "relax_no_st": {
+      "n_eqs": 269,
+      "n_vars": 270,
+      "rank": 168,
+      "status": "UNSAT"
+    },
+    "relax_no_sym": {
+      "n_eqs": 180,
+      "n_vars": 270,
+      "rank": 80,
+      "status": "UNSAT"
+    }
+  },
+  "theorem": "T5_five_loop_minimal_unsat_core"
+}

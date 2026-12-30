@@ -1,0 +1,28 @@
+{
+  "j_st_fail": 0,
+  "jac_counts": {
+    "2-term": 5313,
+    "3-term": 6719
+  },
+  "one_term_fails": 0,
+  "source_sha256": "d5ded300c829760f8561b9469f2925c0eca0c3400498b9ea8e54e1a45aeb1252",
+  "theorem": "T4_five_loop_12032_edge_jacobi_census",
+  "three_term_nonzero": 6268,
+  "three_term_nonzero_max_partner_k_hist": {
+    "1": 4,
+    "2": 857,
+    "3": 2928,
+    "4": 2479
+  },
+  "three_term_unique_nonzero": 1950,
+  "three_term_unique_triples": 2111,
+  "three_term_zero": 451,
+  "total_edge_flips": 12032,
+  "two_term_excluded_partner_reasons": {
+    "1L_triangle": 4993,
+    "2L_3pt": 1177
+  },
+  "two_term_fails": 2029,
+  "two_term_zero": 3284,
+  "unlisted_partners": 0
+}

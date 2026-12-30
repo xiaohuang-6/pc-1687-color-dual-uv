@@ -1,0 +1,517 @@
+{
+  "aut_sym_failures": 0,
+  "color_odd_graphs_count": 23,
+  "color_odd_graphs_sample": [
+    61,
+    137,
+    456,
+    462,
+    463,
+    650,
+    654,
+    673,
+    675,
+    680,
+    682,
+    693,
+    694,
+    695,
+    696,
+    717,
+    743,
+    747,
+    748,
+    749
+  ],
+  "comb_mismatches": 0,
+  "flag_counts": {
+    "1PR_dangling_tree": 293,
+    "4L_2pt_doubleprop": 21,
+    "5L_1pt": 6
+  },
+  "forbidden_true_bubbles_hits": 0,
+  "homogeneity_errors": 0,
+  "max_ldeg_342": {
+    "1": 5,
+    "2": 121,
+    "3": 98,
+    "4": 24,
+    "zero": 94
+  },
+  "max_ldeg_410": {
+    "0": 9,
+    "1": 9,
+    "2": 51,
+    "3": 200,
+    "4": 141
+  },
+  "max_ldeg_hist": {
+    "0": 9,
+    "1": 14,
+    "2": 172,
+    "3": 298,
+    "4": 165,
+    "zero": 94
+  },
+  "missing_st_errors": 0,
+  "n_additional_diagrams": 342,
+  "n_diagrams": 752,
+  "n_original_diagrams": 410,
+  "n_zero_numerators": 94,
+  "ngon_box_violations": 0,
+  "ngon_hist": {
+    "10": {
+      "0": 2561
+    },
+    "11": {
+      "0": 1407
+    },
+    "12": {
+      "0": 465
+    },
+    "4": {
+      "0": 1350
+    },
+    "5": {
+      "0": 860,
+      "1": 1081,
+      "2": 7
+    },
+    "6": {
+      "0": 1293,
+      "1": 496,
+      "2": 874,
+      "3": 11,
+      "4": 2
+    },
+    "7": {
+      "0": 2378,
+      "1": 193,
+      "2": 174,
+      "3": 312,
+      "4": 7
+    },
+    "8": {
+      "0": 3501
+    },
+    "9": {
+      "0": 3224
+    }
+  },
+  "ngon_violation_samples": [
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        6,
+        7,
+        8,
+        11,
+        17
+      ],
+      "deg": 3,
+      "excess": 1,
+      "gid": 241,
+      "n": 6
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        6,
+        10,
+        12,
+        15,
+        19
+      ],
+      "deg": 4,
+      "excess": 2,
+      "gid": 320,
+      "n": 6
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        6,
+        10,
+        12,
+        14,
+        19
+      ],
+      "deg": 4,
+      "excess": 2,
+      "gid": 329,
+      "n": 6
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        6,
+        8,
+        10,
+        11,
+        18,
+        20
+      ],
+      "deg": 4,
+      "excess": 1,
+      "gid": 354,
+      "n": 7
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        6,
+        8,
+        10,
+        11,
+        14,
+        19
+      ],
+      "deg": 3,
+      "excess": 1,
+      "gid": 361,
+      "n": 6
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        6,
+        9,
+        12,
+        14,
+        15,
+        19
+      ],
+      "deg": 4,
+      "excess": 1,
+      "gid": 362,
+      "n": 7
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        6,
+        8,
+        12,
+        14,
+        18,
+        19
+      ],
+      "deg": 4,
+      "excess": 1,
+      "gid": 363,
+      "n": 7
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        6,
+        9,
+        10,
+        12,
+        14,
+        19
+      ],
+      "deg": 3,
+      "excess": 1,
+      "gid": 372,
+      "n": 6
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        7,
+        8,
+        10,
+        11,
+        18,
+        20
+      ],
+      "deg": 4,
+      "excess": 1,
+      "gid": 378,
+      "n": 7
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        6,
+        8,
+        10,
+        11,
+        18,
+        19
+      ],
+      "deg": 4,
+      "excess": 1,
+      "gid": 387,
+      "n": 7
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        6,
+        9,
+        10,
+        11,
+        18,
+        20
+      ],
+      "deg": 4,
+      "excess": 1,
+      "gid": 388,
+      "n": 7
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        8,
+        9,
+        12,
+        15,
+        19
+      ],
+      "deg": 3,
+      "excess": 1,
+      "gid": 393,
+      "n": 6
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        6,
+        7,
+        9,
+        11,
+        12,
+        14,
+        20
+      ],
+      "deg": 4,
+      "excess": 1,
+      "gid": 400,
+      "n": 7
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        8,
+        9,
+        10,
+        11,
+        18
+      ],
+      "deg": 3,
+      "excess": 1,
+      "gid": 408,
+      "n": 6
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        8,
+        12,
+        14,
+        19,
+        20
+      ],
+      "deg": 3,
+      "excess": 1,
+      "gid": 461,
+      "n": 6
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        6,
+        9,
+        10,
+        11,
+        20
+      ],
+      "deg": 3,
+      "excess": 1,
+      "gid": 464,
+      "n": 6
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        8,
+        9,
+        10,
+        17
+      ],
+      "deg": 2,
+      "excess": 1,
+      "gid": 465,
+      "n": 5
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        7,
+        8,
+        12,
+        19,
+        20
+      ],
+      "deg": 3,
+      "excess": 1,
+      "gid": 471,
+      "n": 6
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        6,
+        8,
+        11,
+        13,
+        20
+      ],
+      "deg": 3,
+      "excess": 1,
+      "gid": 473,
+      "n": 6
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        9,
+        11,
+        13,
+        17
+      ],
+      "deg": 2,
+      "excess": 1,
+      "gid": 478,
+      "n": 5
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        6,
+        8,
+        13,
+        14,
+        19,
+        20
+      ],
+      "deg": 3,
+      "excess": 1,
+      "gid": 478,
+      "n": 6
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        7,
+        8,
+        12,
+        13,
+        15
+      ],
+      "deg": 2,
+      "excess": 1,
+      "gid": 484,
+      "n": 5
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        7,
+        8,
+        12,
+        13,
+        15
+      ],
+      "deg": 2,
+      "excess": 1,
+      "gid": 485,
+      "n": 5
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        7,
+        9,
+        11,
+        12
+      ],
+      "deg": 2,
+      "excess": 1,
+      "gid": 502,
+      "n": 5
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        6,
+        8,
+        10,
+        12,
+        20
+      ],
+      "deg": 3,
+      "excess": 1,
+      "gid": 509,
+      "n": 6
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        8,
+        11,
+        12,
+        13
+      ],
+      "deg": 2,
+      "excess": 1,
+      "gid": 609,
+      "n": 5
+    },
+    {
+      "chordless": true,
+      "cycle": [
+        5,
+        9,
+        11,
+        12,
+        13
+      ],
+      "deg": 2,
+      "excess": 1,
+      "gid": 646,
+      "n": 5
+    }
+  ],
+  "ngon_violations": 27,
+  "ngon_violations_chordless": 27,
+  "numerator_terms_max": 2159,
+  "numerator_terms_median": 83,
+  "numerator_terms_min": 0,
+  "numerator_terms_total": 170170,
+  "source_arxiv": "1804.09311 (anc/N4YM_5loop.m, not redistributed)",
+  "source_sha256": "d5ded300c829760f8561b9469f2925c0eca0c3400498b9ea8e54e1a45aeb1252",
+  "theorem": "T3_five_loop_752_diagram_audit"
+}
